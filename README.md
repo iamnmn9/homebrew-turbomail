@@ -3,17 +3,16 @@
 Install [TurboMail](https://turbomail.ai) — the privacy-first, local-AI email client — on macOS with Homebrew.
 
 ```sh
-brew install --cask iamnmn9/turbomail/turbomail
-```
-
-Or tap first, then install:
-
-```sh
 brew tap iamnmn9/turbomail
 brew install --cask turbomail
 ```
 
 The cask automatically picks the right build for your Mac (Apple Silicon or Intel).
+
+> **If Homebrew says the tap is untrusted**, run this once, then re-run the install:
+> ```sh
+> brew trust iamnmn9/turbomail
+> ```
 
 ## First launch (public beta)
 
