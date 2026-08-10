@@ -1,18 +1,18 @@
 cask "turbomail" do
-  version "0.9.0-beta.30"
+  version "0.9.0-beta.31"
 
   # The release tag is the part of the version after the dash ("beta.30"),
   # while the DMG filename embeds the full version ("0.9.0-beta.30"). Deriving
   # the tag from the version means a new release only needs `version` + the two
   # sha256 values bumped here.
   on_arm do
-    sha256 "de2cb2c48af1e664c3ac0912e69671b793dfb543de52eaf103f6899aeabe8b4d"
+    sha256 "9ef6255fd86e27b0620c1d7a764481bf49cbc8165e92a22286aac58a9b259c79"
 
     url "https://github.com/iamnmn9/turbomail-releases/releases/download/#{version.sub(/.*-/, "")}/TurboMail-#{version}-arm64.dmg",
         verified: "github.com/iamnmn9/turbomail-releases/"
   end
   on_intel do
-    sha256 "9541186cd94924cce58cf96b50b92e410352e90468be941f1f2bb40e4589fe6e"
+    sha256 "6ef0e2bdf9ba1977fd1338cc160e7b9bf6ef4c773e1b47774976d51864cc7bab"
 
     url "https://github.com/iamnmn9/turbomail-releases/releases/download/#{version.sub(/.*-/, "")}/TurboMail-#{version}.dmg",
         verified: "github.com/iamnmn9/turbomail-releases/"
